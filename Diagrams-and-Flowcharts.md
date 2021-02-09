@@ -2,7 +2,7 @@ User Flowchart:
 
 In the initial planning stage we created this flow chart to help visualise the user journey.
 
-![User Flowchart](app/assets/images/User_Flowchart.png)
+<img width="598" alt="User_Flowchart" src="https://user-images.githubusercontent.com/65397514/107396144-66410100-6af5-11eb-80b5-5fe4b6824ee0.png">
 
 Class Diagrams:
 
