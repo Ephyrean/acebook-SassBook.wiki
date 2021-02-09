@@ -7,11 +7,14 @@ In the initial planning stage we created this flow chart to help visualise the u
 Class Diagrams:
 
 During planning we drafted class diagrams to aid the creation of our databases.
-![Entity Relationship Diagram](app/assets/images/Diagrams.png)
+<img width="539" alt="Diagrams" src="https://user-images.githubusercontent.com/65397514/107395707-f7fc3e80-6af4-11eb-842f-20f9121b4bb4.png">
 
 StoryBoard:
 We created basic mock-ups of each of our pages to guide us through front-end design.
-![Slide3](app/assets/images/StoryBoard1.png)
-![Slide1](app/assets/images/StoryBoard2.png)
-![Slide1](app/assets/images/StoryBoard3.png)
-![Slide1](app/assets/images/StoryBoard4.png)
+<img width="641" alt="StoryBoard1" src="https://user-images.githubusercontent.com/65397514/107395795-0cd8d200-6af5-11eb-91af-9f1483b457bd.png">
+
+<img width="678" alt="StoryBoard2" src="https://user-images.githubusercontent.com/65397514/107395836-16623a00-6af5-11eb-9eb0-7fb8b2b05e5b.png">
+
+<img width="551" alt="StoryBoard3" src="https://user-images.githubusercontent.com/65397514/107395870-20843880-6af5-11eb-9fcf-a61cb471a81f.png">
+
+<img width="491" alt="StoryBoard4" src="https://user-images.githubusercontent.com/65397514/107395902-2a0da080-6af5-11eb-9bf5-3b333bcf4f47.png">
